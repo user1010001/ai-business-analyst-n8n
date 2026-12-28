@@ -1,0 +1,38 @@
+[
+  {
+    "test": "valid shop",
+    "http_status": 200,
+    "status": "draft_needs_review",
+    "passed": true
+  },
+  {
+    "test": "valid CRM",
+    "http_status": 200,
+    "status": "draft_needs_review",
+    "passed": true
+  },
+  {
+    "test": "too short",
+    "http_status": 400,
+    "status": "invalid_request",
+    "passed": true
+  },
+  {
+    "test": "unknown tool",
+    "http_status": 502,
+    "status": "agent_error",
+    "passed": true
+  },
+  {
+    "test": "malformed response",
+    "http_status": 502,
+    "status": "agent_error",
+    "passed": true
+  },
+  {
+    "test": "unknown source",
+    "http_status": 502,
+    "status": "agent_error",
+    "passed": true
+  }
+]
